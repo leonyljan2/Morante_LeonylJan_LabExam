@@ -1,0 +1,231 @@
+<?php
+// login.php
+?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    display:flex;
+    height:100vh;
+    background:#f4f4f4;
+}
+
+.container{
+    display:flex;
+    width:100%;
+}
+
+/* LEFT SIDE */
+.left{
+    width:50%;
+    background:#f2f2f2;
+    background-image: radial-gradient(#ccc 1px, transparent 1px);
+    background-size:20px 20px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+}
+
+.logo-top{
+    margin-top:-187px;
+    background:linear-gradient(135deg,#ffd400,#ffb700);
+    padding:10px 20px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    width:800px;
+    margin-bottom:5px;
+}
+
+.logo-top img{
+    width:220px;
+}
+
+.form-box{
+    margin-top:50px;
+    width:320px;
+}
+
+.form-box h2{
+    font-size:20px;
+    margin-bottom:5px;
+}
+
+.form-box small{
+    font-size:12px;
+    color:#666;
+}
+
+.form-box input{
+    width:100%;
+    padding:10px;
+    margin-top:10px;
+    border-radius:6px;
+    border:1px solid #ccc;
+    font-size:13px;
+}
+
+.forgot{
+    text-align:right;
+    font-size:11px;
+    margin-top:5px;
+}
+
+.forgot a{
+    text-decoration:none;
+    color:#007bff;
+}
+
+.btn{
+    width:100%;
+    padding:10px;
+    margin-top:12px;
+    background:#1f2e3a;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:13px;
+}
+
+.divider{
+    text-align:center;
+    margin:15px 0;
+    font-size:12px;
+    color:#888;
+}
+
+.social-btn{
+    width:100%;
+    padding:8px;
+    border-radius:6px;
+    border:1px solid #ddd;
+    background:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    margin-top:8px;
+    cursor:pointer;
+    font-size:12px;
+}
+
+.google-icon{
+    font-weight:bold;
+    font-size:16px;
+}
+.google-icon span:nth-child(1){color:#4285F4;}
+.google-icon span:nth-child(2){color:#EA4335;}
+.google-icon span:nth-child(3){color:#FBBC05;}
+.google-icon span:nth-child(4){color:#4285F4;}
+.google-icon span:nth-child(5){color:#34A853;}
+.google-icon span:nth-child(6){color:#EA4335;}
+
+.fb-icon{
+    width:18px;
+    height:18px;
+    background:#1877F2;
+    border-radius:50%;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:bold;
+    font-size:12px;
+}
+
+.signup{
+    text-align:center;
+    font-size:12px;
+    margin-top:12px;
+}
+
+/* RIGHT SIDE */
+.right{
+    width:50%;
+    background:linear-gradient(135deg,#ffd400,#ffb700);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.right img{
+    width:70%;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- LEFT -->
+    <div class="left">
+        <div class="logo-top">
+            <img src="logo-header.png" style="width:360px;">
+        </div>
+
+        <div class="form-box">
+            <h2>LOG IN</h2>
+            <small>UM College of Computing Education (CCE)</small>
+
+            <form method="POST">
+                <input type="text" placeholder="Email/Username" required>
+                <input type="password" placeholder="Password" required>
+
+                <div class="forgot">
+                    <a href="#">Forgot Password?</a>
+                </div>
+
+                <button class="btn">Sign in</button>
+            </form>
+
+            <div class="divider">or</div>
+
+            <div class="social-btn">
+                <div class="google-icon">
+                    <span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span>
+                </div>
+                Sign in with Google
+            </div>
+
+            <div class="social-btn">
+                <div class="fb-icon">f</div>
+                Sign in with Facebook
+            </div>
+
+            <div class="signup">
+                Don't have an account?
+                <a href="register.php">Sign up</a>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- RIGHT -->
+    <div class="right">
+        <img src="main-logo.jpg" style="width:755px;">
+    </div>
+
+</div>
+
+</body>
+</html>
